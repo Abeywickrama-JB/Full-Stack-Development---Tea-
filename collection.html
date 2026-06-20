@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, shrink-to-fit=no">
+  <title>Our Tea Collection | Richard Tea - Royal Blends</title>
+  <meta name="description" content="Explore our premium collection of Classic Black Teas, Flavoured Teas, Green Teas, Wellness Blends, and Royal Gifts.">
+  
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header solid">
+    <div class="wrapper">
+      <a href="index.html" class="header__logo">
+        <img src="https://richard-tea.com/local/templates/main2/img/logo.svg" alt="Richard Tea Logo" style="height: 45px;">
+      </a>
+      
+      <nav>
+        <ul class="header__nav">
+          <li class="header__nav--item"><a href="index.html#about">About Richard</a></li>
+          <li class="header__nav--item">
+            <a href="collection.html">Our tea</a>
+            <div class="header__subNav">
+              <ul>
+                <li>Types</li>
+                <li><a href="collection.html?type=classic-black-teas">Classic black teas</a></li>
+                <li><a href="collection.html?type=fruit-and-herbal-teas">Flavoured black teas</a></li>
+                <li><a href="collection.html?type=green-teas-and-tisanes">Green teas and tisanes</a></li>
+              </ul>
+              <ul>
+                <li>Collections</li>
+                <li><a href="collection.html?type=gifts">Tea gifts</a></li>
+                <li><a href="collection.html?type=wellness-collection">Wellness Collection</a></li>
+              </ul>
+              <ul>
+                <li>Formats</li>
+                <li><a href="collection.html?format=sachets">Sachets</a></li>
+                <li><a href="collection.html?format=leaf-and-granules">Leaf and granules</a></li>
+                <li><a href="collection.html?format=pyramids">Pyramids</a></li>
+              </ul>
+            </div>
+          </li>
+          <li class="header__nav--item"><a href="journal.html">Journal</a></li>
+          <li class="header__nav--item"><a href="news.html">Offers & news</a></li>
+        </ul>
+      </nav>
+      
+      <div class="header__lang">
+        <a href="#" class="ru">ru</a>
+        <span class="en current">en</span>
+        <a href="#" class="kz">kz</a>
+      </div>
+      
+      <div class="header__mobile-btn js-hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu">
+    <a href="index.html#about">About Richard</a>
+    <a href="collection.html">Our tea</a>
+    <a href="journal.html">Journal</a>
+    <a href="news.html">Offers & news</a>
+  </div>
+
+  <!-- Main Container -->
+  <main class="wrapper collection-container">
+    
+    <!-- Sidebar Filters -->
+    <aside class="collection-sidebar">
+      <div class="filter-group">
+        <h3 class="filter-group__title">Types</h3>
+        <ul class="filter-list">
+          <li class="filter-item" data-filter="all"><a href="javascript:void(0)">Show All Teas</a></li>
+          <li class="filter-item" data-filter="type-classic-black-teas"><a href="javascript:void(0)">Classic black teas</a></li>
+          <li class="filter-item" data-filter="type-fruit-and-herbal-teas"><a href="javascript:void(0)">Flavoured black teas</a></li>
+          <li class="filter-item" data-filter="type-green-teas-and-tisanes"><a href="javascript:void(0)">Green teas and tisanes</a></li>
+        </ul>
+      </div>
+
+      <div class="filter-group">
+        <h3 class="filter-group__title">Collections</h3>
+        <ul class="filter-list">
+          <li class="filter-item" data-filter="type-gifts"><a href="javascript:void(0)">Tea gifts</a></li>
+          <li class="filter-item" data-filter="type-wellness-collection"><a href="javascript:void(0)">Wellness Collection</a></li>
+        </ul>
+      </div>
+
+      <div class="filter-group">
+        <h3 class="filter-group__title">Formats</h3>
+        <ul class="filter-list">
+          <li class="filter-item" data-filter="format-sachets"><a href="javascript:void(0)">Sachets</a></li>
+          <li class="filter-item" data-filter="format-leaf-and-granules"><a href="javascript:void(0)">Leaf and granules</a></li>
+          <li class="filter-item" data-filter="format-pyramids"><a href="javascript:void(0)">Pyramids</a></li>
+        </ul>
+      </div>
+    </aside>
+
+    <!-- Catalog Section -->
+    <section class="collection-catalog">
+      <h1 id="catalog-title">Our Teas</h1>
+      <div class="h1-desc" id="catalog-subtitle">royal blends created by tea masters</div>
+      
+      <div class="product-grid" id="product_grid">
+        <!-- Products will be generated dynamically by JavaScript -->
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="wrapper flex-container">
+      <div class="col col-1">
+        <div class="box">
+          <a href="index.html" class="footer__logo">
+            <img src="https://richard-tea.com/local/templates/main2/img/logo.svg" alt="Richard Tea Logo" style="height: 55px; filter: drop-shadow(0 0 1px rgba(255,255,255,0.5));">
+          </a>
+          <span class="link modal-popup" data-target="modal_callback_popup">Feedback</span>
+          <div class="box-bottom">
+            <p>For distributors</p>
+            <a href="tel:+74957757505">+7 (495) 775-75-05</a>
+          </div>
+        </div>
+      </div>
+      
+      <div class="col col-2">
+        <div class="box">
+          <ul>
+            <li>Types</li>
+            <li><a href="collection.html?type=classic-black-teas">Classic black teas</a></li>
+            <li><a href="collection.html?type=fruit-and-herbal-teas">Flavoured black teas</a></li>
+            <li><a href="collection.html?type=green-teas-and-tisanes">Green teas and tisanes</a></li>
+          </ul>
+        </div>
+        <div class="box">
+          <ul>
+            <li>Formats</li>
+            <li><a href="collection.html?format=sachets">Sachets</a></li>
+            <li><a href="collection.html?format=leaf-and-granules">Leaf and granules</a></li>
+            <li><a href="collection.html?format=pyramids">Pyramids</a></li>
+          </ul>
+        </div>
+        <div class="box">
+          <ul>
+            <li>Collections</li>
+            <li><a href="collection.html?type=gifts">Tea gifts</a></li>
+            <li><a href="collection.html?type=wellness-collection">Wellness Collection</a></li>
+          </ul>
+        </div>
+        <div class="box box-about">
+          <ul>
+            <li>&nbsp;</li>
+            <li><a href="index.html#about">About the brand</a></li>
+            <li><a href="journal.html">Interesting things about tea</a></li>
+            <li><a href="news.html">Promotions and news</a></li>
+          </ul>
+        </div>
+      </div>
+      
+      <div class="col col-3">
+        <div class="footer__social">
+          <div class="subTitle">Stay tuned for updates</div>
+          <a href="https://vk.com/richard_royal_tea" target="_blank" class="footer__social-icon">VK</a>
+        </div>
+        <ul>
+          <li><a href="#">Personal data processing policy</a></li>
+          <li><a href="#">Cookie Policy</a></li>
+          <li><a href="#">Site Usage Policy</a></li>
+        </ul>
+        <div class="footer__copyright">
+          Developed in <a href="https://sputniki.com/" target="_blank" class="link">Sputniki</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Modal Drawer (Feedback Form) -->
+  <div class="modal-drawer" id="modal_callback_popup">
+    <div class="modal-drawer__header">
+      <h3 class="h3">Feedback</h3>
+      <div class="modal-drawer__close">&times;</div>
+    </div>
+    
+    <div class="modal-drawer__content">
+      <div class="tabs">
+        <button class="tab-btn active" data-target="tab-product">Product Review</button>
+        <button class="tab-btn" data-target="tab-inquiry">Another Question</button>
+      </div>
+
+      <!-- Tab 1: Product Review -->
+      <div class="tab-content active" id="tab-product">
+        <form class="form" method="post" enctype="multipart/form-data">
+          
+          <div class="form-row-2">
+            <div class="form-group">
+              <input type="text" class="form-control" name="product" placeholder="Product name *" required>
+            </div>
+            <div class="form-group">
+              <input type="text" class="form-control" name="article" placeholder="Product article *" required>
+            </div>
+          </div>
+          
+          <div class="form-section-title">More about the product</div>
+
+          <div class="form-row-2">
+            <div class="form-group">
+              <input type="date" class="form-control" name="date" placeholder="Date of manufacture *">
+            </div>
+            <div class="form-group">
+              <input type="time" class="form-control" name="time" placeholder="Time *">
+            </div>
+          </div>
+
+          <div class="form-row-2">
+            <div class="form-group">
+              <input type="text" class="form-control" name="number" placeholder="Production line number *" required>
+            </div>
+            <div class="form-group">
+              <select class="form-control" name="formats">
+                <option disabled selected>Packaging format</option>
+                <option value="100 package">100 package</option>
+                <option value="100 sachet">100 sachet</option>
+                <option value="25 sachet">25 sachet</option>
+                <option value="20 sachet">20 sachet</option>
+                <option value="90g">90g</option>
+                <option value="180g">180g</option>
+                <option value="Gift wrapping">Gift wrapping</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-section-title">Message</div>
+          <div class="form-group">
+            <textarea class="form-control" name="message" rows="3" placeholder="What do you want to tell us? *" required></textarea>
+          </div>
+
+          <div class="form-group file-upload-wrapper">
+            <label class="file-upload-label">
+              <span class="file-upload-text">Attach a file (JPEG/PNG photo only) *</span>
+              <span class="plus-icon">+</span>
+              <input type="file" name="file" accept=".jpg, .png" required>
+            </label>
+          </div>
+
+          <div class="form-section-title">Contact details</div>
+          <div class="form-row-2">
+            <div class="form-group">
+              <input type="text" class="form-control" name="name" placeholder="Name *" required>
+            </div>
+            <div class="form-group">
+              <input type="email" class="form-control" name="email" placeholder="Email *" required>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label class="checkbox-label">
+              <input type="checkbox" required checked>
+              <span>By clicking the button, I consent to the processing of personal data in accordance with the <a href="#" target="_blank">privacy policy</a>.</span>
+            </label>
+          </div>
+
+          <div class="for-but">
+            <button type="submit" class="btn btn-solid form-submit-btn">Send</button>
+          </div>
+        </form>
+      </div>
+
+      <!-- Tab 2: Another Question -->
+      <div class="tab-content" id="tab-inquiry">
+        <form class="form" method="post">
+          
+          <div class="form-section-title">Contact details</div>
+          <div class="form-row-2">
+            <div class="form-group">
+              <input type="text" class="form-control" name="name" placeholder="Name *" required>
+            </div>
+            <div class="form-group">
+              <input type="email" class="form-control" name="email" placeholder="Email *" required>
+            </div>
+          </div>
+
+          <div class="form-section-title">Message</div>
+          <div class="form-group">
+            <textarea class="form-control" name="message" rows="3" placeholder="What do you want to tell us? *" required></textarea>
+          </div>
+
+          <div class="form-group">
+            <label class="checkbox-label">
+              <input type="checkbox" required checked>
+              <span>By clicking the button, I consent to the processing of personal data in accordance with the <a href="#" target="_blank">privacy policy</a>.</span>
+            </label>
+          </div>
+
+          <div class="for-but">
+            <button type="submit" class="btn btn-solid form-submit-btn">Send</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Product Detail Modal -->
+  <div class="product-modal" id="product_detail_modal">
+    <div class="product-modal__close">&times;</div>
+    <div class="product-modal__grid">
+      <div class="product-modal__left">
+        <img id="m_img" src="" alt="product">
+      </div>
+      <div class="product-modal__right">
+        <span class="product-modal__cat" id="m_cat"></span>
+        <h2 class="product-modal__title" id="m_title"></h2>
+        <p class="product-modal__desc" id="m_desc"></p>
+        
+        <div class="product-modal__meta">
+          <div><strong>Ingredients:</strong> <span id="m_ingredients"></span></div>
+          <div><strong>Brewing Instruction:</strong> <span id="m_brewing"></span></div>
+        </div>
+        
+        <button class="btn btn-solid" onclick="document.querySelector('.product-modal__close').click()">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal Backdrop -->
+  <div class="modal-backdrop" id="modal_backdrop"></div>
+
+  <!-- JS -->
+  <script src="js/app.js"></script>
+  <script>
+    // Mock Product Data
+    const products = [
+      {
+        id: 1,
+        name: "Royal Breakfast",
+        type: "classic-black-teas",
+        format: "sachets",
+        price: "$6.99",
+        rating: "★★★★★",
+        imgUrl: "https://images.unsplash.com/photo-1597481499750-3e6b22637e12?auto=format&fit=crop&q=80&w=400",
+        desc: "A rich and traditional English breakfast blend. Selected from top Indian and Ceylon gardens, providing a strong, full-bodied cup with malty undertones.",
+        ingredients: "100% pure black tea blend (Assam and Ceylon).",
+        brewing: "Brew in freshly boiled water (100°C) for 3-5 minutes."
+      },
+      {
+        id: 2,
+        name: "Royal Lord Grey",
+        type: "fruit-and-herbal-teas",
+        format: "sachets",
+        price: "$7.49",
+        rating: "★★★★☆",
+        imgUrl: "https://images.unsplash.com/photo-1563822249548-9a72b6353cd1?auto=format&fit=crop&q=80&w=400",
+        desc: "A timeless English classic. Fine Ceylon black tea expertly scented with natural bergamot oil citrus flavor and decorated with blue cornflower petals.",
+        ingredients: "Ceylon black tea, natural bergamot flavoring, cornflower petals.",
+        brewing: "Brew in freshly boiled water (100°C) for 3 minutes."
+      },
+      {
+        id: 3,
+        name: "Royal Green",
+        type: "green-teas-and-tisanes",
+        format: "sachets",
+        price: "$6.99",
+        rating: "★★★★★",
+        imgUrl: "https://images.unsplash.com/photo-1627435601361-ec25f5b1d0e5?auto=format&fit=crop&q=80&w=400",
+        desc: "Fine Chinese green tea, carefully steam-processed to preserve its light emerald color, fresh sweet aroma, and rich antioxidants.",
+        ingredients: "100% green tea.",
+        brewing: "Brew in hot water (80°C) for 2-3 minutes."
+      },
+      {
+        id: 4,
+        name: "Royal Jasmine Green",
+        type: "green-teas-and-tisanes",
+        format: "pyramids",
+        price: "$8.49",
+        rating: "★★★★★",
+        imgUrl: "https://images.unsplash.com/photo-1597481669461-39589d97bf95?auto=format&fit=crop&q=80&w=400",
+        desc: "Premium green tea scented naturally by layering with fresh jasmine blossoms, then portioned into nylon mesh pyramids for optimal infusion.",
+        ingredients: "Chinese green tea, natural jasmine petals.",
+        brewing: "Brew in hot water (85°C) for 3 minutes."
+      },
+      {
+        id: 5,
+        name: "Royal Thyme & Rosemary",
+        type: "fruit-and-herbal-teas",
+        format: "leaf-and-granules",
+        price: "$9.99",
+        rating: "★★★★☆",
+        imgUrl: "https://images.unsplash.com/photo-1576092768241-dec231879fc3?auto=format&fit=crop&q=80&w=400",
+        desc: "An aromatic combination of fine black tea leaves mixed with wild mountain thyme sprigs and rosemary. Offers a savory, soothing, and earthy experience.",
+        ingredients: "Black tea, dried thyme, dried rosemary.",
+        brewing: "Brew in freshly boiled water (100°C) for 4-5 minutes."
+      },
+      {
+        id: 6,
+        name: "Royal Peach & Mint",
+        type: "fruit-and-herbal-teas",
+        format: "sachets",
+        price: "$7.49",
+        rating: "★★★★☆",
+        imgUrl: "https://images.unsplash.com/photo-1562007908-17c67e870c88?auto=format&fit=crop&q=80&w=400",
+        desc: "A summery black tea infusion. A juicy sweet peach flavour notes blended perfectly with fresh peppermint leaves for a crisp, clean cooling finish.",
+        ingredients: "Black tea, peppermint leaves, peach flavouring.",
+        brewing: "Brew in freshly boiled water (100°C) for 3-4 minutes."
+      },
+      {
+        id: 7,
+        name: "Royal Selection Gift Box",
+        type: "gifts",
+        format: "pyramids",
+        price: "$24.99",
+        rating: "★★★★★",
+        imgUrl: "https://images.unsplash.com/photo-1544787219-7f47ccb76574?auto=format&fit=crop&q=80&w=400",
+        desc: "A grand royal assortment presented in an embossed metal gold box. Features 9 different signature premium blends including black, green, and herbal teas.",
+        ingredients: "Assortment of black tea, green tea, herbal infusions and natural flavourings.",
+        brewing: "Instructions vary by tea type (specified inside box)."
+      },
+      {
+        id: 8,
+        name: "Royal Ginger & Lemon",
+        type: "wellness-collection",
+        format: "pyramids",
+        price: "$8.99",
+        rating: "★★★★☆",
+        imgUrl: "https://images.unsplash.com/photo-1514733670139-4d87a19bc194?auto=format&fit=crop&q=80&w=400",
+        desc: "An invigorating caffeine-free herbal infusion. Spicy hot ginger root is balanced with zesty lemon peels and sweet lemongrass to boost your natural defenses.",
+        ingredients: "Ginger root, lemongrass, lemon peel, licorice root.",
+        brewing: "Brew in boiled water (100°C) for 5-7 minutes."
+      },
+      {
+        id: 9,
+        name: "Royal Immune Blend",
+        type: "wellness-collection",
+        format: "leaf-and-granules",
+        price: "$11.99",
+        rating: "★★★★★",
+        imgUrl: "https://images.unsplash.com/photo-1597481499750-3e6b22637e12?auto=format&fit=crop&q=80&w=400",
+        desc: "A supportive functional loose leaf tea. Rich herbal combination packed with rosehips, hibiscus flowers, echinacea herbs, and natural berries for premium body care.",
+        ingredients: "Hibiscus, rosehip, echinacea, apple pieces, strawberry flavouring.",
+        brewing: "Brew in boiled water (100°C) for 6-8 minutes."
+      },
+      {
+        id: 10,
+        name: "Royal Lion Crest Tin",
+        type: "gifts",
+        format: "leaf-and-granules",
+        price: "$14.99",
+        rating: "★★★★★",
+        imgUrl: "https://images.unsplash.com/photo-1498804103079-a6351b050096?auto=format&fit=crop&q=80&w=400",
+        desc: "A collector's item. A majestic deep royal blue tin can embossed with the golden lion crest, containing premium loose leaf Ceylon Orange Pekoe black tea.",
+        ingredients: "100% Ceylon Orange Pekoe black tea.",
+        brewing: "Brew in freshly boiled water (100°C) for 4 minutes."
+      }
+    ];
+
+    // Filter Logic
+    document.addEventListener('DOMContentLoaded', () => {
+      const grid = document.getElementById('product_grid');
+      const filterItems = document.querySelectorAll('.filter-item');
+      const catalogTitle = document.getElementById('catalog-title');
+      const catalogSubtitle = document.getElementById('catalog-subtitle');
+
+      function renderProducts(filterKey) {
+        grid.innerHTML = '';
+        
+        let filtered = products;
+        
+        if (filterKey !== 'all') {
+          const [filterType, filterVal] = filterKey.split('-');
+          filtered = products.filter(p => p[filterType] === filterVal);
+        }
+
+        if (filtered.length === 0) {
+          grid.innerHTML = '<p class="text-center" style="grid-column: span 3; padding: 40px; color: var(--color-text-muted);">No teas found matching this category.</p>';
+          return;
+        }
+
+        filtered.forEach(p => {
+          const card = document.createElement('div');
+          card.className = 'product-card';
+          card.innerHTML = `
+            <div>
+              <div class="product-card__img">
+                <img src="${p.imgUrl}" alt="${p.name}">
+              </div>
+              <div class="product-card__rating">${p.rating}</div>
+              <h3 class="product-card__title">${p.name}</h3>
+              <p class="product-card__desc">${p.desc.substring(0, 75)}...</p>
+            </div>
+            <div>
+              <div class="product-card__price">${p.price}</div>
+              <button class="btn btn-solid w-100" onclick="openProductDetails('${p.name}', '${p.type.replace(/-/g, ' ').toUpperCase()}', '${p.desc}', '${p.ingredients}', '${p.brewing}', '${p.imgUrl}')">Details</button>
+            </div>
+          `;
+          grid.appendChild(card);
+        });
+      }
+
+      // Check URL parameters for initial filter
+      const urlParams = new URLSearchParams(window.location.search);
+      const paramType = urlParams.get('type');
+      const paramFormat = urlParams.get('format');
+      let initialFilter = 'all';
+
+      if (paramType) {
+        initialFilter = `type-${paramType}`;
+      } else if (paramFormat) {
+        initialFilter = `format-${paramFormat}`;
+      }
+
+      // Set active sidebar item
+      filterItems.forEach(item => {
+        const filterVal = item.getAttribute('data-filter');
+        if (filterVal === initialFilter) {
+          item.classList.add('active');
+          catalogTitle.innerText = item.querySelector('a').innerText;
+        } else {
+          item.classList.remove('active');
+        }
+
+        // Bind click events
+        item.addEventListener('click', () => {
+          filterItems.forEach(i => i.classList.remove('active'));
+          item.classList.add('active');
+          
+          const newFilter = item.getAttribute('data-filter');
+          catalogTitle.innerText = item.querySelector('a').innerText;
+          
+          window.history.replaceState({}, document.title, window.location.pathname);
+          
+          renderProducts(newFilter);
+        });
+      });
+
+      renderProducts(initialFilter);
+    });
+  </script>
+</body>
+</html>
